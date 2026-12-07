@@ -1,6 +1,6 @@
 // 빤디따라마 영상 데이터 (자동 생성)
-// 총 307개 영상, 28개 카테고리
-// 생성일: 2026-11-19
+// 총 308개 영상, 28개 카테고리
+// 생성일: 2026-12-07
 // 정렬: 제목의 강 번호 기준 (없으면 날짜순)
 
 // 기본 카테고리 (영상 수 기준)
@@ -337,7 +337,7 @@ const VIDEOS = [
   {"id":"cKUlw10Njbg","title":"초전법륜경 (3) : 보살께서 마지막생에 출가하신 후 고행수행을 하기까지  (Dhammacakkappavattana·sutta)","duration":"59:59","durationSec":3599,"category":"초전법륜경","sortKey":20160723,"date":"2016-07-23","order":165},
   {"id":"cNM35BzbZqM","title":"[12연기] 19강 - 윈냐나빳짜야 나마루빵, 나마루빠빳짜야 살라야따낭 | 빤디따라마 | 아야 마나삐까 | 2020.07.12","duration":"1:26:01","durationSec":5161,"category":"12연기","sortKey":20200019,"date":"2020-07-14","order":166},
   {"id":"cUPpMLpNiu8","title":"무아인경 (8) :  의식온이 무상한 모습 - 오온의 비유 (Anattalakkhaṇa-sutta)","duration":"1:52:57","durationSec":6777,"category":"무아인경","sortKey":20180723,"date":"2018-07-23","order":167},
-  {"id":"cXwy0lfRsnA","title":"[2008-3] 수행을 보호하는 4가지 법 (부처관, 자애관, 부정관, 죽음관) | 집중수행 법문 | 빤디따라마 큰스님(아신 빤디따비왐사) | 2008.03.28","duration":"56:23","durationSec":3383,"category":"집중수행 법문 | 빤디따라마 큰스님(아신 빤디따비왐사)","sortKey":20210601,"date":"2021-06-01","order":168},
+  {"id":"cXwy0lfRsnA","title":"[2008-3] 수행을 보호하는 4가지 법 (부처관, 자애관, 부정��, 죽음관) | 집중수행 법문 | 빤디따라마 큰스님(아신 빤디따비왐사) | 2008.03.28","duration":"56:23","durationSec":3383,"category":"집중수행 법문 | 빤디따라마 큰스님(아신 빤디따비왐사)","sortKey":20210601,"date":"2021-06-01","order":168},
   {"id":"cxZxHmIVobc","title":"[12연기] 23강 - 팟사빳짜야 웨다나 (2) | 빤디따라마 | 아야 마나삐까 | 2020.08.16","duration":"1:37:43","durationSec":5863,"category":"12연기","sortKey":20200023,"date":"2020-08-16","order":169},
   {"id":"dbKI3dIOmMM","title":"왐미까숟따(개미언덕의 경) 2강","duration":"1:05:02","durationSec":3902,"category":"왐미까숟따","sortKey":20160002,"date":"2016-09-29","order":170},
   {"id":"dr50LbqXOb8","title":"헤마와따숟따 (Hemavata·sutta) 9강","duration":"1:14:27","durationSec":4467,"category":"헤마와따경","sortKey":20170009,"date":"2017-10-06","order":171},
@@ -349,7 +349,7 @@ const VIDEOS = [
   {"id":"ffz_wFeQoJE","title":"실라완따 숟따  Sīlavanta·sutta  (계행있는 이의 경) 9강","duration":"59:56","durationSec":3596,"category":"실라완따숟따","sortKey":20160009,"date":"2016-11-05","order":177},
   {"id":"gJUuIhVgMmg","title":"실라완따 숟따 Sīlavanta·sutta  (계행있는 이의 경) 16강 | 바와나 디빠니 Bhāvanā dīpanī  19강","duration":"1:08:42","durationSec":4122,"category":"실라완따숟따","sortKey":20160016,"date":"2016-11-13","order":178},
   {"id":"gKncV5GYhrE","title":"무아인경 (19) : 느낌, 지각을 11가지로 관하는 모습 (Anattalakkhaṇa-sutta)","duration":"1:57:37","durationSec":7057,"category":"무아인경","sortKey":20181016,"date":"2018-10-16","order":179},
-  {"id":"gVMFMidoivU","title":"마하사띠빧타나숟따 13강【 닛데사와라 】 까야누���싸나 (7) - 삼빠자나의 장 (2) | 빤디따라마 | 아야 마나삐까 | 2025.10.12","duration":"1:33:22","durationSec":5602,"category":"마하사띠빧타나숟따(대념처경)","sortKey":20250013,"date":"2025-10-31","order":180},
+  {"id":"gVMFMidoivU","title":"마하사띠빧타나숟따 13강【 닛데사와라 】 까야누빳싸나 (7) - 삼빠자나의 장 (2) | 빤디따라마 | 아야 마나삐까 | 2025.10.12","duration":"1:33:22","durationSec":5602,"category":"마하사띠빧타나숟따(대념처경)","sortKey":20250013,"date":"2025-10-31","order":180},
   {"id":"ghzWdNAiJTI","title":"헤마와따숟따 (Hemavata·sutta) 3강","duration":"1:31:40","durationSec":5500,"category":"헤마와따경","sortKey":20170003,"date":"2017-10-01","order":181},
   {"id":"gi4kfPJV2Is","title":"헤마와따숟따 (Hemavata·sutta) 2강","duration":"1:15:26","durationSec":4526,"category":"헤마와따경","sortKey":20170002,"date":"2017-09-13","order":182},
   {"id":"gzXd2-5T5iI","title":"[12연기] 6강 - 상카라빳짜야 윈냐낭 (1) | 빤디따라마 | 아야 마나삐까 | 2019.08.11","duration":"1:38:56","durationSec":5936,"category":"12연기","sortKey":20190006,"date":"2019-08-19","order":183},
@@ -475,5 +475,6 @@ const VIDEOS = [
   {"id":"O6smFbOGm2A","title":"37가지 깨달음의 편에 있는 성품(37조도품) | 6.칠각지 7.팔정도  | 사띠빧타나 집중수행 법문(8) | 아야 마나삐까 | 20261010","duration":"1:12:20","durationSec":4340,"category":"37조도품","sortKey":20261027,"date":"2026-10-27","order":303},
   {"id":"Pd5MbupLI5I","title":"자눗소니 바라문 경(Jāṇussoṇi Brāhmaṇa Sutta)  | 사띠빧타나 집중수행 회향 법문(9) | 아야 마나삐까 | 20261011","duration":"13:12","durationSec":792,"category":"37조도품","sortKey":20261027,"date":"2026-10-27","order":304},
   {"id":"odlyFPK6Y10","title":"마하사띠빧타나숟따 20강【 닛데사와라 】까야누빳싸나 (14) - 성분의 성품으로 마음에 두는 방법의 장 (4) | 빤디따라마 | 아야 마나삐까 | 2026.10.25.","duration":"1:26:02","durationSec":5162,"category":"마하사띠빧타나숟따(대념처경)","sortKey":20260020,"date":"2026-11-07","order":305},
-  {"id":"a-OkM3oDT-Y","title":"마하사띠빧타나숟따 21강【 닛데사와라 】까야누빳싸나 (15) - 아홉가지 묘지에서의 부정관의 장 (1)) | 빤디따라마 | 아야 마나삐까 | 2026.11.14.","duration":"1:16:35","durationSec":4595,"category":"비분류","sortKey":20260021,"date":"2026-11-18","order":306}
+  {"id":"a-OkM3oDT-Y","title":"마하사띠빧타나숟따 21강【 닛데사와라 】까야누빳싸나 (15) - 아홉가지 묘지에서의 부정관의 장 (1)) | 빤디따라마 | 아야 마나삐까 | 2026.11.14.","duration":"1:16:35","durationSec":4595,"category":"비분류","sortKey":20260021,"date":"2026-11-18","order":306},
+  {"id":"xLyShFzGpHc","title":"22강 닛데사와라 까야누빳싸나 16 1206","duration":"1:13:02","durationSec":4382,"category":"마하사띠빧타나숟따(대념처경)","sortKey":20260022,"date":"2026-12-07","order":307}
 ]
